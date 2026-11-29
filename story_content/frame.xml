@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
-<bwFrame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" default_layout="npnxnanbnsnfns10110000001" textdirection="ltr" textengine="DirectWrite" device="false" fontscale="100" captionFontScale="100" kbshortcuts="false" skip_nav_enabled="true" chromeless="true" preventUpscale="true" outputtype="undefined" theme="unified" themeAccentColor="0x4893B8">
+<bwFrame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" default_layout="npnxnanbnsnfns01001100011" textdirection="ltr" textengine="DirectWrite" device="false" fontscale="100" captionFontScale="100" kbshortcuts="false" skip_nav_enabled="true" chromeless="false" preventUpscale="true" outputtype="undefined" theme="unified" themeAccentColor="0x4F81BD">
   <layouts>
-    <layout name="npnxnanbsnfns10110000001" font="Lato" controllayout="npnxnanbsnfns10110000001" colorscheme="npnxnanbnsnfns10110000001" string_table="npnxnanbnsnfns10110000001" />
-    <layout name="pxabnsnfns10110000001" font="Lato" controllayout="pxabnsnfns10110000001" colorscheme="npnxnanbnsnfns10110000001" string_table="npnxnanbnsnfns10110000001" />
-    <layout name="npxnabnsnfns10110000001" font="Lato" controllayout="npxnabnsnfns10110000001" colorscheme="npnxnanbnsnfns10110000001" string_table="npnxnanbnsnfns10110000001" />
-    <layout name="npnxnanbnsnfns10110000001" font="Lato" controllayout="npnxnanbnsnfns10110000001" colorscheme="npnxnanbnsnfns10110000001" string_table="npnxnanbnsnfns10110000001" />
-    <layout name="pxabnsnfns10110000000" font="Lato" controllayout="pxabnsnfns10110000000" colorscheme="npnxnanbnsnfns10110000001" string_table="npnxnanbnsnfns10110000001" />
+    <layout name="npnxnanbsnfns01001100011" font="Lato" controllayout="npnxnanbsnfns01001100011" colorscheme="npnxnanbnsnfns01001100011" string_table="npnxnanbnsnfns01001100011" />
+    <layout name="pxabnsnfns01001100011" font="Lato" controllayout="pxabnsnfns01001100011" colorscheme="npnxnanbnsnfns01001100011" string_table="npnxnanbnsnfns01001100011" />
+    <layout name="npxnabnsnfns01001100011" font="Lato" controllayout="npxnabnsnfns01001100011" colorscheme="npnxnanbnsnfns01001100011" string_table="npnxnanbnsnfns01001100011" />
+    <layout name="npnxnanbnsnfns01001100011" font="Lato" controllayout="npnxnanbnsnfns01001100011" colorscheme="npnxnanbnsnfns01001100011" string_table="npnxnanbnsnfns01001100011" />
+    <layout name="pxabnsnfns01001100010" font="Lato" controllayout="pxabnsnfns01001100010" colorscheme="npnxnanbnsnfns01001100011" string_table="npnxnanbnsnfns01001100011" />
+    <layout name="npnxnanbnsnfns01001100010" font="Lato" controllayout="npnxnanbnsnfns01001100010" colorscheme="npnxnanbnsnfns01001100011" string_table="npnxnanbnsnfns01001100011" />
   </layouts>
   <control_options>
     <optiongroups>
@@ -13,13 +14,16 @@
         <options>
           <option name="title_enabled" value="true">
             <options>
-              <option name="title_text" value="Driving Sales Excellence Knowledge Bank" />
+              <option name="title_text" value="Driving Sales Excellence – The Knowledge Bank" />
             </options>
           </option>
-          <option name="logo_enabled" value="false">
-            <options />
+          <option name="logo_enabled" value="true">
+            <options>
+              <option name="logo_url" />
+              <option name="html5_logo_url" value="mobile/6F6ZIUU8AlN.png" />
+            </options>
           </option>
-          <option name="sidebar_enabled" value="false">
+          <option name="sidebar_enabled" value="true">
             <options>
               <option name="sidebarpos" value="left" />
               <option name="closed" value="false" />
@@ -27,8 +31,8 @@
           </option>
           <optionlist name="tabs">
             <listitems>
-              <listitem name="resources" value="false" group="linkright" />
-              <listitem name="outline" value="false" group="sidebar" />
+              <listitem name="resources" value="true" group="linkright" />
+              <listitem name="outline" value="true" group="sidebar" />
               <listitem name="glossary" value="false" group="sidebar" />
               <listitem name="transcript" value="false" group="sidebar" />
             </listitems>
@@ -43,7 +47,7 @@
               <option name="height" value="135" />
             </options>
           </option>
-          <option name="logoAltText" />
+          <option name="logoAltText" value="Al-Naboodah-thumb.png" />
           <option name="logoAltTextEnabled" value="true" />
         </options>
       </optiongroup>
@@ -60,15 +64,15 @@
       <optiongroup name="controls">
         <options>
           <option name="volume" value="false" />
-          <option name="seekbar" value="true">
+          <option name="seekbar" value="false">
             <options>
               <option name="readonly" value="false" />
               <option name="readonlyOnce" value="false" />
             </options>
           </option>
-          <option name="pauseplay" value="true" />
-          <option name="replay" value="true" />
-          <option name="search" value="false" />
+          <option name="pauseplay" value="false" />
+          <option name="replay" value="false" />
+          <option name="search" value="true" />
           <option name="closed_captions" value="false" />
           <option name="settings" value="false" />
           <option name="fullScreenToggle" value="false" />
@@ -77,7 +81,7 @@
       </optiongroup>
       <optiongroup name="bottombaroptions">
         <options>
-          <option name="bottombar_enabled" value="true" />
+          <option name="bottombar_enabled" value="false" />
         </options>
       </optiongroup>
       <optiongroup name="buttonoptions">
@@ -85,6 +89,16 @@
           <option name="next" value="icontext" />
           <option name="previous" value="icontext" />
           <option name="submit" value="icontext" />
+        </options>
+      </optiongroup>
+      <optiongroup name="courseOptions">
+        <options>
+          <option name="thumbnailEnabled" value="true" />
+          <option name="thumbnailAltText" value="Final Showroom1.png_e74c5806.png" />
+          <option name="thumbnailDisplayName" value="Final Showroom1.png_e74c5806.png" />
+          <option name="thumbnailUrl" value="story_content/66ka7aiVxku.png" />
+          <option name="thumbnailAltTextEnabled" value="true" />
+          <option name="thumbnailFillFrame" value="true" />
         </options>
       </optiongroup>
       <optiongroup name="ccOptions">
@@ -100,12 +114,12 @@
     </optiongroups>
   </control_options>
   <control_layouts>
-    <control_layout name="npnxnanbsnfns10110000001">
+    <control_layout name="npnxnanbsnfns01001100011">
       <control name="volume" enabled="false" />
-      <control name="seekbar" enabled="true" />
-      <control name="replay" enabled="true" />
-      <control name="pauseplay" enabled="true" />
-      <control name="logo" enabled="false" />
+      <control name="seekbar" enabled="false" />
+      <control name="replay" enabled="false" />
+      <control name="pauseplay" enabled="false" />
+      <control name="logo" enabled="true" />
       <control name="previous" enabled="false" />
       <control name="next" enabled="false" />
       <control name="swipeleft" enabled="false" />
@@ -115,22 +129,22 @@
       <control name="submit" enabled="true" />
       <control name="finish" enabled="false" />
       <control name="submitall" enabled="false" />
-      <control name="resources" enabled="false" />
+      <control name="resources" enabled="true" />
       <control name="glossary" enabled="false" />
       <control name="transcript" enabled="false" />
-      <control name="outline" enabled="false">
+      <control name="outline" enabled="true">
         <controls>
-          <control name="search" enabled="false" />
+          <control name="search" enabled="true" />
         </controls>
       </control>
       <control name="close_btn" enabled="true" />
     </control_layout>
-    <control_layout name="pxabnsnfns10110000001">
+    <control_layout name="pxabnsnfns01001100011">
       <control name="volume" enabled="false" />
-      <control name="seekbar" enabled="true" />
-      <control name="replay" enabled="true" />
-      <control name="pauseplay" enabled="true" />
-      <control name="logo" enabled="false" />
+      <control name="seekbar" enabled="false" />
+      <control name="replay" enabled="false" />
+      <control name="pauseplay" enabled="false" />
+      <control name="logo" enabled="true" />
       <control name="previous" enabled="true" />
       <control name="next" enabled="true" />
       <control name="swipeleft" enabled="true" />
@@ -140,22 +154,22 @@
       <control name="submit" enabled="false" />
       <control name="finish" enabled="false" />
       <control name="submitall" enabled="false" />
-      <control name="resources" enabled="false" />
+      <control name="resources" enabled="true" />
       <control name="glossary" enabled="false" />
       <control name="transcript" enabled="false" />
-      <control name="outline" enabled="false">
+      <control name="outline" enabled="true">
         <controls>
-          <control name="search" enabled="false" />
+          <control name="search" enabled="true" />
         </controls>
       </control>
       <control name="close_btn" enabled="true" />
     </control_layout>
-    <control_layout name="npxnabnsnfns10110000001">
+    <control_layout name="npxnabnsnfns01001100011">
       <control name="volume" enabled="false" />
-      <control name="seekbar" enabled="true" />
-      <control name="replay" enabled="true" />
-      <control name="pauseplay" enabled="true" />
-      <control name="logo" enabled="false" />
+      <control name="seekbar" enabled="false" />
+      <control name="replay" enabled="false" />
+      <control name="pauseplay" enabled="false" />
+      <control name="logo" enabled="true" />
       <control name="previous" enabled="false" />
       <control name="next" enabled="true" />
       <control name="swipeleft" enabled="false" />
@@ -165,22 +179,22 @@
       <control name="submit" enabled="false" />
       <control name="finish" enabled="false" />
       <control name="submitall" enabled="false" />
-      <control name="resources" enabled="false" />
+      <control name="resources" enabled="true" />
       <control name="glossary" enabled="false" />
       <control name="transcript" enabled="false" />
-      <control name="outline" enabled="false">
+      <control name="outline" enabled="true">
         <controls>
-          <control name="search" enabled="false" />
+          <control name="search" enabled="true" />
         </controls>
       </control>
       <control name="close_btn" enabled="true" />
     </control_layout>
-    <control_layout name="npnxnanbnsnfns10110000001">
+    <control_layout name="npnxnanbnsnfns01001100011">
       <control name="volume" enabled="false" />
-      <control name="seekbar" enabled="true" />
-      <control name="replay" enabled="true" />
-      <control name="pauseplay" enabled="true" />
-      <control name="logo" enabled="false" />
+      <control name="seekbar" enabled="false" />
+      <control name="replay" enabled="false" />
+      <control name="pauseplay" enabled="false" />
+      <control name="logo" enabled="true" />
       <control name="previous" enabled="false" />
       <control name="next" enabled="false" />
       <control name="swipeleft" enabled="false" />
@@ -190,22 +204,22 @@
       <control name="submit" enabled="false" />
       <control name="finish" enabled="false" />
       <control name="submitall" enabled="false" />
-      <control name="resources" enabled="false" />
+      <control name="resources" enabled="true" />
       <control name="glossary" enabled="false" />
       <control name="transcript" enabled="false" />
-      <control name="outline" enabled="false">
+      <control name="outline" enabled="true">
         <controls>
-          <control name="search" enabled="false" />
+          <control name="search" enabled="true" />
         </controls>
       </control>
       <control name="close_btn" enabled="true" />
     </control_layout>
-    <control_layout name="pxabnsnfns10110000000">
+    <control_layout name="pxabnsnfns01001100010">
       <control name="volume" enabled="false" />
-      <control name="seekbar" enabled="true" />
-      <control name="replay" enabled="true" />
-      <control name="pauseplay" enabled="true" />
-      <control name="logo" enabled="false" />
+      <control name="seekbar" enabled="false" />
+      <control name="replay" enabled="false" />
+      <control name="pauseplay" enabled="false" />
+      <control name="logo" enabled="true" />
       <control name="previous" enabled="true" />
       <control name="next" enabled="true" />
       <control name="swipeleft" enabled="true" />
@@ -215,19 +229,44 @@
       <control name="submit" enabled="false" />
       <control name="finish" enabled="false" />
       <control name="submitall" enabled="false" />
-      <control name="resources" enabled="false" />
+      <control name="resources" enabled="true" />
       <control name="glossary" enabled="false" />
       <control name="transcript" enabled="false" />
-      <control name="outline" enabled="false">
+      <control name="outline" enabled="true">
         <controls>
-          <control name="search" enabled="false" />
+          <control name="search" enabled="true" />
+        </controls>
+      </control>
+      <control name="close_btn" enabled="false" />
+    </control_layout>
+    <control_layout name="npnxnanbnsnfns01001100010">
+      <control name="volume" enabled="false" />
+      <control name="seekbar" enabled="false" />
+      <control name="replay" enabled="false" />
+      <control name="pauseplay" enabled="false" />
+      <control name="logo" enabled="true" />
+      <control name="previous" enabled="false" />
+      <control name="next" enabled="false" />
+      <control name="swipeleft" enabled="false" />
+      <control name="swiperight" enabled="false" />
+      <control name="fullScreenToggle" enabled="false" />
+      <control name="playbackSpeedControl" enabled="false" />
+      <control name="submit" enabled="false" />
+      <control name="finish" enabled="false" />
+      <control name="submitall" enabled="false" />
+      <control name="resources" enabled="true" />
+      <control name="glossary" enabled="false" />
+      <control name="transcript" enabled="false" />
+      <control name="outline" enabled="true">
+        <controls>
+          <control name="search" enabled="true" />
         </controls>
       </control>
       <control name="close_btn" enabled="false" />
     </control_layout>
   </control_layouts>
   <colorschemes>
-    <colorscheme name="npnxnanbnsnfns10110000001">
+    <colorscheme name="npnxnanbnsnfns01001100011">
       <color_group name="accessibility">
         <group_colors>
           <color name="focus_rect">
@@ -251,14 +290,14 @@
           <color name="htmlpage_bg_color">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+                <color rgb="0x282828" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="preloader">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x8C8C8C" alpha="100" stop="0" />
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
@@ -269,7 +308,7 @@
           <color name="link_text">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x585858" alpha="100" stop="0" />
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
@@ -350,7 +389,7 @@
           <color name="bio_text">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x585858" alpha="100" stop="0" />
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
@@ -361,7 +400,7 @@
           <color name="duration">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0xDCDCDC" alpha="100" stop="0" />
+                <color rgb="0x3C3C3C" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
@@ -389,7 +428,7 @@
           <color name="text">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x585858" alpha="100" stop="0" />
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
@@ -400,42 +439,42 @@
           <color name="text">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x464646" alpha="100" stop="0" />
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="btn_text">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x464646" alpha="100" stop="0" />
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="inner">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x316300" alpha="100" stop="0" />
+                <color rgb="0x316300" alpha="0" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="bg">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0xFAFAFA" alpha="100" stop="0" />
+                <color rgb="0x212121" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="diva">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x000000" alpha="0" stop="0" />
+                <color rgb="0x4E4E4E" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="divb">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x000000" alpha="0" stop="0" />
+                <color rgb="0x4E4E4E" alpha="0" stop="0" />
               </colors>
             </fill>
           </color>
@@ -449,21 +488,21 @@
           <color name="border">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0xFAFAFA" alpha="100" stop="0" />
+                <color rgb="0x454545" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="separator">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x464646" alpha="100" stop="0" />
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="selected_border">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x464646" alpha="100" stop="0" />
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
@@ -474,14 +513,14 @@
           <color name="slide_text">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+                <color rgb="0xE2E2E2" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="html_text">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x464646" alpha="100" stop="0" />
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
@@ -502,28 +541,28 @@
           <color name="btn_border">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x214400" alpha="100" stop="0" />
+                <color rgb="0xD3D3D3" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="btn_hover">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x428E00" alpha="100" stop="0" />
+                <color rgb="0x444444" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="btn_down">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x2E5D00" alpha="100" stop="0" />
+                <color rgb="0x444444" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="btn_bg">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x3C7C00" alpha="100" stop="0" />
+                <color rgb="0x222222" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
@@ -534,7 +573,7 @@
           <color name="scene_text">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x2C2F30" alpha="100" stop="0" />
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
@@ -550,21 +589,21 @@
           <color name="text">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x464646" alpha="100" stop="0" />
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="viewed">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x464646" alpha="100" stop="0" />
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="hover">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x000000" alpha="5" stop="0" />
+                <color rgb="0xFFFFFF" alpha="6" stop="0" />
               </colors>
             </fill>
           </color>
@@ -574,7 +613,7 @@
           <color name="selected_hover_border">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x8E8F8E" alpha="100" stop="0" />
+                <color rgb="0x6C6C6C" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
@@ -599,21 +638,21 @@
           <color name="text">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x464646" alpha="100" stop="0" />
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="hover">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x464646" alpha="100" stop="0" />
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="heading_text">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x2C2F30" alpha="100" stop="0" />
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
@@ -652,7 +691,7 @@
           <color name="text">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x464646" alpha="100" stop="0" />
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
@@ -670,7 +709,7 @@
           <color name="hover">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x000000" alpha="5" stop="0" />
+                <color rgb="0xFFFFFF" alpha="6" stop="0" />
               </colors>
             </fill>
           </color>
@@ -745,21 +784,21 @@
           <color name="hover">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x272B2C" alpha="100" stop="0" />
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="selected">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x272B2C" alpha="100" stop="0" />
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="text">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x585858" alpha="100" stop="0" />
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
@@ -773,14 +812,14 @@
           <color name="panel_bg">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0xFAFAFA" alpha="100" stop="0" />
+                <color rgb="0x212121" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="bottom_border">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x8E8F8E" alpha="100" stop="0" />
+                <color rgb="0x6C6C6C" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
@@ -791,7 +830,7 @@
           <color name="btn_icon_color">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x8C8C8C" alpha="100" stop="0" />
+                <color rgb="0xB4B4B4" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
@@ -805,7 +844,7 @@
           <color name="seek_bg">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x8E8F8E" alpha="100" stop="0" />
+                <color rgb="0x6C6C6C" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
@@ -851,7 +890,7 @@
           <color name="text_active">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x2C2F30" alpha="100" stop="0" />
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
@@ -865,7 +904,7 @@
           <color name="search_text">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x464646" alpha="100" stop="0" />
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
@@ -886,7 +925,7 @@
           <color name="icon">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x585858" alpha="100" stop="0" />
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
@@ -900,21 +939,21 @@
           <color name="outer_border">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x8E8F8E" alpha="100" stop="0" />
+                <color rgb="0x6C6C6C" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="bg">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x000000" alpha="5" stop="0" />
+                <color rgb="0xFFFFFF" alpha="6" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="bg_in_tab">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0xEAEAEA" alpha="100" stop="0" />
+                <color rgb="0x545454" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
@@ -967,14 +1006,14 @@
           <color name="button_bg">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x585858" alpha="80" stop="0" />
+                <color rgb="0xB3B4B3" alpha="75" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="button_bg_hover">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x585858" alpha="80" stop="0" />
+                <color rgb="0xB3B4B3" alpha="75" stop="0" />
               </colors>
             </fill>
           </color>
@@ -1006,14 +1045,14 @@
           <color name="bg">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0xFAFAFA" alpha="100" stop="0" />
+                <color rgb="0x212121" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="generic_shadow">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x373737" alpha="77" stop="0" />
+                <color rgb="0x000000" alpha="94" stop="0" />
               </colors>
             </fill>
           </color>
@@ -1021,15 +1060,14 @@
             <fill type="linear" rotation="0">
               <colors>
                 <color rgb="0x000000" alpha="0" stop="0" />
-                <color rgb="0x000000" alpha="1" stop="89" />
-                <color rgb="0x000000" alpha="6" stop="255" />
+                <color rgb="0x000000" alpha="30" stop="255" />
               </colors>
             </fill>
           </color>
           <color name="border">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0xFAFAFA" alpha="100" stop="0" />
+                <color rgb="0x454545" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
@@ -1097,7 +1135,7 @@
           <color name="btn_icon_color">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x585858" alpha="100" stop="0" />
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
@@ -1111,7 +1149,7 @@
           <color name="btn_text">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x585858" alpha="100" stop="0" />
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
@@ -1125,7 +1163,7 @@
           <color name="btn_hover">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x272B2C" alpha="100" stop="0" />
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
@@ -1171,42 +1209,42 @@
           <color name="brandhighlight">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x4893B8" alpha="100" stop="0" />
+                <color rgb="0x4F81BD" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="brandhighlight_secondary">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x4893B8" alpha="100" stop="0" />
+                <color rgb="0xFFFFFF" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="text">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x585858" alpha="100" stop="0" />
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="text_hover">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x272B2C" alpha="100" stop="0" />
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="text_selected">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x272B2C" alpha="100" stop="0" />
+                <color rgb="0xF8F8F8" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="diva">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0xFAFAFA" alpha="100" stop="0" />
+                <color rgb="0x454545" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
@@ -1220,28 +1258,28 @@
           <color name="menu_shade">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0xFAFAFA" alpha="100" stop="0" />
+                <color rgb="0x212121" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="border">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0xFFFFFF" alpha="0" stop="0" />
+                <color rgb="0x282828" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="bg">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+                <color rgb="0x282828" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="slide_bg">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0xFFFFFF" alpha="100" stop="0" />
+                <color rgb="0x282828" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
@@ -1255,28 +1293,28 @@
           <color name="selected_bg">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x000000" alpha="5" stop="0" />
+                <color rgb="0xFFFFFF" alpha="6" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="selected_border">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x8E8F8E" alpha="100" stop="0" />
+                <color rgb="0x6C6C6C" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="separator">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x8E8F8E" alpha="100" stop="0" />
+                <color rgb="0x454545" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="control_border">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x8E8F8E" alpha="100" stop="0" />
+                <color rgb="0x6C6C6C" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
@@ -1287,7 +1325,7 @@
           <color name="panel_bg">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0xFAFAFA" alpha="100" stop="0" />
+                <color rgb="0x212121" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
@@ -1301,42 +1339,42 @@
           <color name="toggle_border">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x919191" alpha="100" stop="0" />
+                <color rgb="0x7C7C7C" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="toggle_thumb_off">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x585858" alpha="100" stop="0" />
+                <color rgb="0xA2A2A2" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="toggle_track_on">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x4893B8" alpha="30" stop="0" />
+                <color rgb="0x4F81BD" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="toggle_track_off">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0xE9E9E9" alpha="100" stop="0" />
+                <color rgb="0xFFFFFF" alpha="10" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="toggle_label">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x464646" alpha="100" stop="0" />
+                <color rgb="0xBABBBA" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="settings_border_color">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0xFAFAFA" alpha="100" stop="0" />
+                <color rgb="0x454545" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
@@ -1347,7 +1385,7 @@
           <color name="panel_bg">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0xFAFAFA" alpha="100" stop="0" />
+                <color rgb="0x212121" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
@@ -1382,21 +1420,21 @@
           <color name="slider_bg">
             <fill type="linear" rotation="0">
               <colors>
-                <color rgb="0x8E8F8E" alpha="100" stop="0" />
+                <color rgb="0x6C6C6C" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="slider_shadow">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0x000000" alpha="20" stop="0" />
+                <color rgb="0x000000" alpha="40" stop="0" />
               </colors>
             </fill>
           </color>
           <color name="volume_border_color">
             <fill type="linear" rotation="90">
               <colors>
-                <color rgb="0xFAFAFA" alpha="100" stop="0" />
+                <color rgb="0x454545" alpha="100" stop="0" />
               </colors>
             </fill>
           </color>
@@ -1405,165 +1443,165 @@
     </colorscheme>
   </colorschemes>
   <string_tables>
-    <string_table name="npnxnanbnsnfns10110000001">
-      <string id="acc_cc_hide">Hide captions (Ctrl+Alt+C)</string>
-      <string id="acc_cc_show">Show captions (Ctrl+Alt+C)</string>
-      <string id="acc_enter_fullscreen">Enter full-screen (Ctrl+Alt+F)</string>
-      <string id="acc_exit_fullscreen">Exit full-screen (Ctrl+Alt+F)</string>
-      <string id="acc_locked">locked</string>
-      <string id="acc_modern_video_captions">video captions</string>
-      <string id="acc_modern_video_fullscreen">full-screen video</string>
-      <string id="acc_modern_video_mute">mute video</string>
-      <string id="acc_modern_video_pause">pause video</string>
-      <string id="acc_modern_video_pip">picture-in-picture</string>
-      <string id="acc_modern_video_play">play video</string>
-      <string id="acc_modern_video_playback_speed">playback speed</string>
-      <string id="acc_modern_video_settings">video settings</string>
-      <string id="acc_modern_video_transcript">Open</string>
-      <string id="acc_modern_video_volume">video volume</string>
-      <string id="acc_mute">Mute (Ctrl+Alt+M)</string>
-      <string id="acc_next">Next (Ctrl+Alt+Period)</string>
-      <string id="acc_next_visual">Next (Ctrl+Alt+.)</string>
-      <string id="acc_pause">Pause (Ctrl+Alt+P)</string>
-      <string id="acc_play">Play (Ctrl+Alt+P)</string>
-      <string id="acc_playback_speed">Playback speed</string>
-      <string id="acc_previous">Previous (Ctrl+Alt+Comma)</string>
-      <string id="acc_previous_visual">Previous (Ctrl+Alt+,)</string>
-      <string id="acc_replay">Replay (Ctrl+Alt+R)</string>
-      <string id="acc_search_input">search</string>
-      <string id="acc_settings">Settings</string>
-      <string id="acc_skipnavigation">Back to top</string>
-      <string id="acc_slide_progress">slide progress</string>
-      <string id="acc_submit">Submit (Ctrl+Alt+S)</string>
-      <string id="acc_three_image_count_of_total_item_visited">%count% of %total% item visited</string>
-      <string id="acc_three_image_count_of_total_items_visited">%count% of %total% items visited</string>
-      <string id="acc_three_image_step_count_of_total">step %count% of %total%</string>
-      <string id="acc_unmute">Unmute (Ctrl+Alt+M)</string>
-      <string id="acc_video_transcript_list">Transcript</string>
-      <string id="acc_visited">visited</string>
-      <string id="acc_window_close">Close</string>
-      <string id="acc_window_move">Move window</string>
-      <string id="acc_window_options">Options</string>
-      <string id="acc_window_resize">Resize window</string>
-      <string id="accessible_text">Accessible text</string>
-      <string id="acctext_shortcut">Toggle accessible text</string>
-      <string id="action">Action</string>
-      <string id="alt_key">Alt</string>
-      <string id="background_audio">Background audio</string>
-      <string id="background_audio_shortcut">Toggle background audio</string>
-      <string id="clear">Clear and return to menu</string>
-      <string id="close">Close</string>
-      <string id="closed_captions">Captions</string>
-      <string id="closedcaptions_shortcut">Toggle captions</string>
-      <string id="continueresponsive">Continue</string>
-      <string id="ctrl_key">Ctrl</string>
-      <string id="desktop_start">Start Course</string>
-      <string id="disabled_orientation">Please rotate your device</string>
-      <string id="enable_keyboardshortcuts">Enable keyboard shortcuts</string>
-      <string id="filter">Filter</string>
-      <string id="fullscreen_shortcut">Toggle full-screen</string>
-      <string id="glossary">Glossary</string>
-      <string id="keyboardshortcuts">Keyboard Shortcuts</string>
-      <string id="keyboardshortcuts_lower">Keyboard shortcuts</string>
-      <string id="mobile_start">Start Course</string>
-      <string id="modern_video_captions_label">Captions</string>
-      <string id="modern_video_captions_off">Off</string>
-      <string id="modern_video_captions_on">On</string>
-      <string id="modern_video_normal_speed">Normal</string>
-      <string id="modern_video_playback_settings">Video Playback Settings</string>
-      <string id="modern_video_playback_speed_title">Playback Speed</string>
-      <string id="modern_video_settings_close">close video settings</string>
-      <string id="mute_shortcut">Mute / unmute</string>
-      <string id="next">NEXT</string>
-      <string id="next_shortcut">Next</string>
-      <string id="outline">Menu</string>
-      <string id="playback_speed_normal">Normal</string>
-      <string id="playback_speed_title">Playback Speed</string>
-      <string id="playpause_shortcut">Play / pause</string>
-      <string id="prev">PREV</string>
-      <string id="previous_shortcut">Previous</string>
-      <string id="progress_hour">hour</string>
-      <string id="progress_hours">hours</string>
-      <string id="progress_minute">minute</string>
-      <string id="progress_minutes">minutes</string>
-      <string id="progress_second">second</string>
-      <string id="progress_seconds">seconds</string>
-      <string id="replay_shortcut">Replay</string>
-      <string id="resources">Resources</string>
-      <string id="restart">Restart</string>
-      <string id="resume">Resume</string>
-      <string id="search">Search...</string>
-      <string id="search_in">Search in:</string>
-      <string id="search_results">Search Results</string>
-      <string id="search_toggle">Search</string>
-      <string id="shift_key">Shift</string>
-      <string id="shortcut">Shortcut</string>
-      <string id="shortcuthelp">List keyboard shortcuts</string>
-      <string id="sidebar_toggle">Sidebar Toggle</string>
-      <string id="slide_text_chk">Slide Text</string>
-      <string id="streaming_video_local_playback_learn_more">Learn More</string>
-      <string id="streaming_video_local_playback_republish">To watch this video, use the preview feature in Storyline 360, upload your published output to a server, publish to Review 360, or switch to static video quality.</string>
-      <string id="streaming_video_local_playback_title">Streaming video is unavailable for local playback.</string>
-      <string id="submit">SUBMIT</string>
-      <string id="submit_shortcut">Submit</string>
-      <string id="terms">Terms</string>
+    <string_table name="npnxnanbnsnfns01001100011">
+      <string id="three_image_progress_audio">progress</string>
       <string id="three_image_audio">audio</string>
       <string id="three_image_camera_down">camera moved down</string>
       <string id="three_image_camera_left">camera moved left</string>
       <string id="three_image_camera_right">camera moved right</string>
       <string id="three_image_camera_up">camera moved up</string>
-      <string id="three_image_count_of_total">%count% of %total%</string>
-      <string id="three_image_count_of_total_visited">%count% of %total% visited</string>
-      <string id="three_image_hotspot">hotspot</string>
-      <string id="three_image_instructions">Use the w, a, s, and d keys to move around the 360 degree image. Press the tab key to jump to interactive markers and hotspots.</string>
-      <string id="three_image_interaction">360 degree image interaction</string>
       <string id="three_image_interaction_free">free exploration mode</string>
       <string id="three_image_interaction_guided">guided tour mode</string>
-      <string id="three_image_interaction_next">next</string>
-      <string id="three_image_interaction_prev">previous</string>
+      <string id="three_image_hotspot">hotspot</string>
+      <string id="progress_hour">hour</string>
+      <string id="progress_hours">hours</string>
+      <string id="three_image_instructions">Use the w, a, s, and d keys to move around the 360 degree image. Press the tab key to jump to interactive markers and hotspots.</string>
+      <string id="three_image_interaction">360 degree image interaction</string>
       <string id="three_image_label">label</string>
       <string id="three_image_marker">marker</string>
+      <string id="progress_minute">minute</string>
+      <string id="progress_minutes">minutes</string>
+      <string id="three_image_interaction_next">next</string>
       <string id="three_image_pause_audio">pause audio</string>
       <string id="three_image_pause_video">pause video</string>
       <string id="three_image_play_audio">play audio</string>
       <string id="three_image_play_video">play video</string>
-      <string id="three_image_progress_audio">progress</string>
-      <string id="three_image_progress_video">progress</string>
+      <string id="three_image_interaction_prev">previous</string>
+      <string id="progress_second">second</string>
+      <string id="progress_seconds">seconds</string>
+      <string id="three_image_count_of_total">%count% of %total%</string>
+      <string id="acc_three_image_step_count_of_total">step %count% of %total%</string>
       <string id="three_image_tooltip">tooltip</string>
-      <string id="three_image_total_item">%total% item</string>
       <string id="three_image_total_items">%total% items</string>
+      <string id="three_image_total_item">%total% item</string>
+      <string id="three_image_progress_video">progress</string>
       <string id="three_image_video">video</string>
       <string id="three_image_video_volume">video volume</string>
-      <string id="togglezoom">Toggle zoom to fit</string>
-      <string id="transcript">Notes</string>
-      <string id="transcript_auto_scroll">Autoscroll</string>
-      <string id="transcript_chk">Notes</string>
-      <string id="transcript_show_timestamp">Show timestamps</string>
-      <string id="video_transcript_resume_autoscroll">Resume autoscroll</string>
-      <string id="video_transcript_select_track">Select track</string>
-      <string id="video_transcript_title">Transcripts</string>
+      <string id="acc_three_image_count_of_total_items_visited">%count% of %total% items visited</string>
+      <string id="acc_three_image_count_of_total_item_visited">%count% of %total% item visited</string>
+      <string id="three_image_count_of_total_visited">%count% of %total% visited</string>
+      <string id="accessible_text">Accessible text</string>
+      <string id="background_audio">Background audio</string>
+      <string id="keyboardshortcuts_lower">Keyboard shortcuts</string>
       <string id="zoom_to_fit">Zoom to fit</string>
+      <string id="modern_video_settings_close">close video settings</string>
+      <string id="acc_modern_video_fullscreen">full-screen video</string>
+      <string id="modern_video_playback_settings">Video Playback Settings</string>
+      <string id="modern_video_captions_off">Off</string>
+      <string id="modern_video_captions_on">On</string>
+      <string id="modern_video_captions_label">Captions</string>
+      <string id="acc_modern_video_settings">video settings</string>
+      <string id="acc_modern_video_mute">mute video</string>
+      <string id="modern_video_normal_speed">Normal</string>
+      <string id="acc_modern_video_pause">pause video</string>
+      <string id="acc_modern_video_pip">picture-in-picture</string>
+      <string id="acc_modern_video_play">play video</string>
+      <string id="modern_video_playback_speed_title">Playback Speed</string>
+      <string id="acc_modern_video_captions">video captions</string>
+      <string id="acc_modern_video_playback_speed">playback speed</string>
+      <string id="acc_modern_video_volume">video volume</string>
+      <string id="closed_captions">Captions</string>
       <string id="comma_key">Comma</string>
+      <string id="continueresponsive">Continue</string>
+      <string id="next">NEXT</string>
+      <string id="prev">PREV</string>
+      <string id="submit">SUBMIT</string>
+      <string id="playback_speed_title">Playback Speed</string>
+      <string id="playback_speed_normal">Normal</string>
       <string id="continue">Continue</string>
+      <string id="glossary">Glossary</string>
+      <string id="terms">Terms</string>
+      <string id="action">Action</string>
+      <string id="alt_key">Alt</string>
+      <string id="ctrl_key">Ctrl</string>
+      <string id="keyboardshortcuts">Keyboard Shortcuts</string>
+      <string id="enable_keyboardshortcuts">Enable keyboard shortcuts</string>
+      <string id="shortcuthelp">List keyboard shortcuts</string>
+      <string id="mute_shortcut">Mute / unmute</string>
+      <string id="next_shortcut">Next</string>
+      <string id="playpause_shortcut">Play / pause</string>
+      <string id="previous_shortcut">Previous</string>
+      <string id="replay_shortcut">Replay</string>
+      <string id="shift_key">Shift</string>
+      <string id="shortcut">Shortcut</string>
+      <string id="submit_shortcut">Submit</string>
+      <string id="acctext_shortcut">Toggle accessible text</string>
+      <string id="background_audio_shortcut">Toggle background audio</string>
+      <string id="closedcaptions_shortcut">Toggle captions</string>
+      <string id="fullscreen_shortcut">Toggle full-screen</string>
+      <string id="togglezoom">Toggle zoom to fit</string>
+      <string id="outline">Menu</string>
+      <string id="transcript">Notes</string>
+      <string id="disabled_orientation">Please rotate your device</string>
       <string id="period_key">Period</string>
       <string id="question_mark_key">Question mark</string>
+      <string id="resources">Resources</string>
+      <string id="restart">Restart</string>
+      <string id="resume">Resume</string>
+      <string id="close">Close</string>
       <string id="acc_select_an_option">Select an option</string>
       <string id="acc_ordinal_eighth">eighth</string>
       <string id="acc_ordinal_fifth">fifth</string>
       <string id="acc_ordinal_first">first</string>
       <string id="acc_ordinal_fourth">fourth</string>
+      <string id="acc_locked">locked</string>
       <string id="outline_container">Menu</string>
+      <string id="acc_next">Next (Ctrl+Alt+Period)</string>
       <string id="acc_ordinal_ninth">ninth</string>
+      <string id="acc_previous">Previous (Ctrl+Alt+Comma)</string>
       <string id="acc_correct_choice">%answer% (correct choice)</string>
+      <string id="acc_search_input">search</string>
       <string id="acc_search_result_status">%count% result found for %term%</string>
       <string id="acc_search_results_status">%count% results found for %term%</string>
       <string id="acc_ordinal_second">second</string>
       <string id="acc_played">%time% played</string>
       <string id="acc_ordinal_seventh">seventh</string>
+      <string id="sidebar_toggle">Sidebar Toggle</string>
       <string id="acc_ordinal_sixth">sixth</string>
+      <string id="acc_skipnavigation">Back to top</string>
+      <string id="acc_slide_progress">slide progress</string>
+      <string id="desktop_start">Start Course</string>
+      <string id="mobile_start">Start Course</string>
       <string id="acc_ordinal_tenth">tenth</string>
       <string id="acc_ordinal_third">third</string>
+      <string id="acc_visited">visited</string>
+      <string id="clear">Clear and return to menu</string>
+      <string id="search_in">Search in:</string>
+      <string id="filter">Filter</string>
+      <string id="search">Search...</string>
+      <string id="transcript_chk">Notes</string>
+      <string id="search_results">Search Results</string>
+      <string id="slide_text_chk">Slide Text</string>
+      <string id="streaming_video_local_playback_learn_more">Learn More</string>
+      <string id="streaming_video_local_playback_republish">To watch this video, use the preview feature in Storyline 360, upload your published output to a server, publish to Review 360, or switch to static video quality.</string>
+      <string id="streaming_video_local_playback_title">Streaming video is unavailable for local playback.</string>
+      <string id="acc_cc_hide">Hide captions (Ctrl+Alt+C)</string>
+      <string id="acc_cc_show">Show captions (Ctrl+Alt+C)</string>
+      <string id="acc_enter_fullscreen">Enter full-screen (Ctrl+Alt+F)</string>
+      <string id="acc_exit_fullscreen">Exit full-screen (Ctrl+Alt+F)</string>
+      <string id="acc_mute">Mute (Ctrl+Alt+M)</string>
+      <string id="acc_next_visual">Next (Ctrl+Alt+.)</string>
+      <string id="acc_pause">Pause (Ctrl+Alt+P)</string>
+      <string id="acc_play">Play (Ctrl+Alt+P)</string>
+      <string id="acc_playback_speed">Playback speed</string>
+      <string id="acc_previous_visual">Previous (Ctrl+Alt+,)</string>
+      <string id="acc_replay">Replay (Ctrl+Alt+R)</string>
+      <string id="search_toggle">Search</string>
+      <string id="acc_settings">Settings</string>
+      <string id="acc_submit">Submit (Ctrl+Alt+S)</string>
+      <string id="acc_unmute">Unmute (Ctrl+Alt+M)</string>
+      <string id="transcript_auto_scroll">Autoscroll</string>
+      <string id="acc_window_close">Close</string>
+      <string id="acc_video_transcript_list">Transcript</string>
       <string id="video_transcript_mobile_label">Transcript</string>
+      <string id="acc_window_move">Move window</string>
+      <string id="acc_modern_video_transcript">Open</string>
+      <string id="acc_window_resize">Resize window</string>
+      <string id="video_transcript_resume_autoscroll">Resume autoscroll</string>
+      <string id="video_transcript_select_track">Select track</string>
+      <string id="transcript_show_timestamp">Show timestamps</string>
+      <string id="video_transcript_title">Transcripts</string>
+      <string id="acc_window_options">Options</string>
       <string id="invalid_prompt_button">OK</string>
       <string id="invalid_prompt_message">You must complete the question before submitting.</string>
       <string id="invalid_prompt_title">Invalid Answer</string>
@@ -1584,17 +1622,95 @@
   <nav_data>
     <outline>
       <links>
-        <slidelink slideid="_player.6iiXzvelMpx" displaytext="Untitled Scene" expand="true" type="slide" translationId="6jjAVJWpFLQ">
+        <slidelink slideid="_player.6iiXzvelMpx.5XsU1UIkStO" displaytext="Home Page" expand="false" type="slide" translationId="6fRpdvD8S10" />
+        <slidelink slideid="_player.5nQi6n8NthP" displaytext="Section 1: Simplified Automotive Terms" expand="true" type="slide" translationId="5quLxPKmC2z">
           <links>
-            <slidelink slideid="_player.6iiXzvelMpx.5o46EPerdds" displaytext="Name " expand="false" type="slide" translationId="6fLhVI3u89O" />
-            <slidelink slideid="_player.6iiXzvelMpx.5llBI1bN6JQ" displaytext="Instructions" expand="false" type="slide" translationId="6jPKP6nxEmO" />
-            <slidelink slideid="_player.6iiXzvelMpx.6BbvmlchJ5k" displaytext="Untitled Slide" expand="false" type="slide" translationId="62lwnL9xar4" />
+            <slidelink slideid="_player.5nQi6n8NthP.6TbFO8gYCrf" displaytext="Simple Terms" expand="false" type="slide" translationId="5ooZELsQ7nU" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.6aGDgu2zuBP" displaytext="Section 2: The Four Models " expand="true" type="slide" translationId="6gGnm4VXUNf">
+          <links>
+            <slidelink slideid="_player.6aGDgu2zuBP.5YUa6Jnuvsb" displaytext="The 4 Models" expand="false" type="slide" translationId="66AcrZ1rsvm">
+              <links>
+                <slidelink slideid="_player.6aGDgu2zuBP.5t5Wds9xH8A" displaytext="TANK 300" expand="false" type="slide" translationId="6qXo3eG3t6b" />
+                <slidelink slideid="_player.6aGDgu2zuBP.6AaXy670SIa" displaytext="TANK 500" expand="false" type="slide" translationId="5mzCEkfjAZR" />
+                <slidelink slideid="_player.6aGDgu2zuBP.60tPC8l4D2R" displaytext="TANK 700" expand="false" type="slide" translationId="5XAN02mOS5w" />
+                <slidelink slideid="_player.6aGDgu2zuBP.5hViDf3PbSN" displaytext="Haval V7" expand="false" type="slide" translationId="5xfdHs10RL0" />
+              </links>
+            </slidelink>
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.65Id0F9Zv7o" displaytext="The Showroom" expand="true" type="slide" translationId="6obShEJFNCw">
+          <links>
+            <slidelink slideid="_player.65Id0F9Zv7o.67bxEm6I9Q0" displaytext="Showroom" expand="false" type="slide" translationId="5hzKdpx2HZC" />
+          </links>
+        </slidelink>
+        <slidelink slideid="_player.6MV86Z51l5D" displaytext="Knowledge Check" expand="true" type="slide" translationId="6462EKlhPpw">
+          <links>
+            <slidelink slideid="_player.6MV86Z51l5D.5v8KoJCH5y2" displaytext="Knowledge Check" expand="false" type="slide" translationId="69T1vFbYnBu" />
+            <slidelink slideid="_player.6MV86Z51l5D.5YIee9f3iT2" displaytext="What does an advocate advisor do that an order taker does not?" expand="false" type="slide" translationId="62AEqflDkpO" />
+            <slidelink slideid="_player.6MV86Z51l5D.6PPfUOwDjpO" displaytext="Which of these customers have a NEED for the feature? Select all that apply." expand="false" type="slide" translationId="6Qgli8x1EPg" />
+            <slidelink slideid="_player.6MV86Z51l5D.6V7zlDifhEu" displaytext="Match each term to its plain-language meaning." expand="false" type="slide" translationId="6mvUhDL4EjO" />
+            <slidelink slideid="_player.6MV86Z51l5D.6apWynjpvVu" displaytext="The TANK 700 has 239 mm of ground clearance. Drag each statement to the correct part of the FAB model." expand="false" type="slide" translationId="6UnAMljIxxe" />
+            <slidelink slideid="_player.6MV86Z51l5D.6bnRpaRproW" displaytext="The HAVAL V7 360-degree camera: Put the FAB statements in order from Feature to Benefit." expand="false" type="slide" translationId="6LPNclfLIOK" />
+            <slidelink slideid="_player.6MV86Z51l5D.5jc7G3rCfZM" displaytext="Select the most appropriate response." expand="false" type="slide" translationId="5zffMkJliMA" />
+            <slidelink slideid="_player.6MV86Z51l5D.6WkVeJjYzSl" displaytext="Select the most appropriate response." expand="false" type="slide" translationId="6AQS4DAZxhG" />
+            <slidelink slideid="_player.6MV86Z51l5D.6KR2ehgSCdw" displaytext="Put the five steps of the sales conversation in order." expand="false" type="slide" translationId="5o9HvJxun2r" />
+            <slidelink slideid="_player.6MV86Z51l5D.5iPid2ACsYh" displaytext="A father needs seven seats. Which model fits?" expand="false" type="slide" translationId="6gXbRxh5IKp" />
+            <slidelink slideid="_player.6MV86Z51l5D.6Dzu4nisnCu" displaytext="Which four checks should you cover in the first 60 seconds? Select all that apply." expand="false" type="slide" translationId="6OxfwhewZ3J" />
           </links>
         </slidelink>
       </links>
     </outline>
+    <search>
+      <slidetext slideid="6iiXzvelMpx.5o46EPerdds" slidebank="false" type="slide">type your name here start start start start</slidetext>
+      <slidetext slideid="6iiXzvelMpx.5XsU1UIkStO" slidebank="false" type="slide">the knowledge bank simplified terms simplified terms simplified terms  home home home  the four models the four models the four models  knowledge check knowledge check knowledge check  the showroom the showroom the showroom  welcome %learnername% to the knowledge bank!  welcome %learnername% to the knowledge bank! </slidetext>
+      <slidetext slideid="5nQi6n8NthP.6TbFO8gYCrf" slidebank="false" type="slide"> 6. common dealership &amp; purchasing terms trim level: distinct equipment packages offered within the same vehicle model (e.g., base, sport, luxury, limited). higher trims often share the same core engine and chassis as the base model while adding upgrades such as leather upholstery, panoramic sunroofs, larger wheels, and advanced driver-assistance features. msrp vs. on-the-road (otr) price: msrp (manufacturer's suggested retail price) is the base price of the vehicle before additions. otr price represents the complete final cost required to legally drive the vehicle off the lot, inclusive of registration, taxes, dealer documentation fees, and sometimes first-year insurance. depreciation: the rate at which a vehicle loses financial value over time. vehicles with lower depreciation retain a higher percentage of their original value, resulting in a better return when you eventually sell or trade the vehicle in.  5. safety, technology &amp; ownership safety systems in our range: haval v7: full-speed adaptive cruise (higher trims), automatic emergency braking, l2 assistance, 2026 a-ncap and e-ncap five stars. tank 300: adaptive cruise, lane keeping, driver fatigue detection. tank 500: blind spot warning, automatic emergency braking, adaptive cruise, lane keeping. tank 700: l2 driving assistance. passive safety (protects occupants during a collision): reinforced passenger cabins, crumple zones (front and rear structural sections designed to deform and absorb crash energy), and airbags (front, side-torso, side-curtain for head protection, knee airbags, and front-center airbags that prevent front occupants from colliding with each other). active safety / adas (helps prevent a collision):  aeb (autonomous emergency braking): automatically applies the brakes if sensors detect an imminent collision with a vehicle, pedestrian, or cyclist. blind-spot monitoring: illuminates a warning indicator in the side mirror when another vehicle is traveling in an adjacent lane out of your direct line of sight. lane-keep assist: provides gentle steering corrections if the vehicle begins drifting out of its lane markings without a turn signal activated. adaptive cruise control (acc): maintains a set highway speed while automatically adjusting pace to keep a safe following distance behind the vehicle ahead. in-cabin technology infotainment &amp; digital instrument cluster: the central touchscreen (controlling navigation, media, and vehicle settings) and the digital display behind the steering wheel (displaying speed, fuel range, and safety alerts). apple carplay and android auto mirror compatible smartphone apps directly onto the vehicle's screen. hud (head-up display): projects key driving data, such as current speed and turn-by-turn directions, onto the lower windshield so you can read it without taking your eyes off the road. 360-degree surround-view camera: combines feeds from multiple exterior cameras to display a composite overhead view of the vehicle and its surroundings, simplifying tight parking maneuvers. audio systems: standard systems typically feature 4 to 6 speakers, whereas branded premium systems (such as bose, harman kardon, or burmester) include 10 to 20+ speakers, dedicated amplifiers, and subwoofers for higher sound clarity. warranty &amp; maintenance bumper-to-bumper (comprehensive) warranty: covers repairs or replacements for almost any component that fails due to a manufacturing defect over a set period or distance (commonly 3 to 5 years, or 100,000 km). routine wear items such as tires, brake pads, and wiper blades are excluded. powertrain / high-voltage battery warranty: extended coverage (often 5 to 10 years) dedicated specifically to the vehicle's most costly mechanical and electrical components, including the engine, transmission, and hybrid/ev battery pack. service contract: a prepaid or dealer-included maintenance plan covering scheduled servicing, such as oil changes, fluid top-ups, and filter replacements, for a specified number of years or kilometers.  4. off-road &amp; utility specifications (suvs &amp; trucks) ground clearance: the vertical distance between the lowest point of the vehicle's undercarriage and the ground. higher clearance (typically 200 mm or more) prevents the underside of the vehicle from striking rocks, tall curbs, or deep sand ruts. approach, breakover &amp; departure angles: measured in degrees, these figures indicate the steepest incline a vehicle can drive onto (approach), crest over (breakover), and descend from (departure) without scraping its front bumper, undercarriage, or rear bumper. wading depth: the maximum depth of water (e.g., 500 mm to 900 mm) through which a vehicle can safely drive without water entering the engine air intake or damaging electrical components. towing capacity &amp; payload: towing capacity is the maximum weight the vehicle can safely pull behind it on a trailer. payload is the maximum combined weight of passengers, luggage, and cargo that can be carried inside or on the vehicle itself.  3. dimensions &amp; vehicle classifications dimensions (length × width × height + wheelbase) in our range: length x width x height. haval v7: 4,800 x 1,950 x 1,843 mm. tank 300: 4,760 x 1,930 x 1,927 mm. tank 500: 4,886 x 1,934 x 1,905 mm. tank 700: 5,105 x 2,061 x 1,952 mm. l × w × h: the exterior measurements of the vehicle, useful for confirming garage fitment and maneuvering in tight parking structures. wheelbase: the distance between the center of the front wheels and the center of the rear wheels. a longer wheelbase generally provides more rear-seat legroom and a smoother, more composed ride over uneven roads. vehicle classifications (smallest to largest / specialized) microcar / city car: ultra-compact, 2-to-4-seat vehicles designed primarily for congested urban streets and tight parking spaces (e.g., smart fortwo, fiat 500). subcompact / compact: practical, fuel-efficient daily commuters with modest exterior footprints and manageable running costs (e.g., toyota yaris, honda civic, volkswagen golf). mid-size &amp; full-size sedans: longer, wider four-door cars engineered for highway stability, generous rear legroom, and large enclosed trunks (e.g., toyota camry, mercedes-benz e-class, bmw 7 series). hatchback / station wagon (estate): vehicles featuring a rear liftgate that opens together with the rear window, offering a taller, more versatile cargo area than a traditional sedan trunk. small / compact suv (crossover): built on a passenger-car platform with a taller body, providing an elevated driving position, easier entry and exit, and flexible cargo space (e.g., toyota rav4, hyundai tucson). mid-size / full-size (standard) suv: larger two- or three-row vehicles capable of seating 6 to 8 passengers, carrying substantial cargo, and towing heavy trailers (e.g., kia telluride, nissan patrol, chevrolet tahoe). minivan (mpv): purpose-built family vehicles with sliding rear doors, low step-in heights, and configurable seating for maximum interior space and convenience (e.g., honda odyssey, kia carnival). convertible / roadster: vehicles equipped with a retractable fabric or folding metal roof for open-air driving. supercar: high-cost, low-slung performance vehicles built with exotic materials and extreme power outputs for racetrack-level speed and handling (e.g., ferrari, mclaren).  2. handling, layout &amp; traction engine positioning front-engine: mounted under the front hood. this is the standard layout for the vast majority of passenger vehicles, offering predictable handling, crash protection, and maximum interior space for passengers and luggage. mid-engine: mounted behind the passenger seats and ahead of the rear axle (common in exotic sports cars). concentrating weight in the center of the vehicle creates exceptionally balanced cornering, but significantly limits cabin and storage space. rear-engine: mounted behind the rear axle (most notably in the porsche 911). places extra weight over the rear tires for strong traction when accelerating out of corners, requiring specialized suspension tuning to maintain balance. drivetrain (which wheels receive power) in our range: haval v7: 2wd or 4wd. tank 300: 4x4. tank 500: 4wd. tank 700: 4wd. fwd (front-wheel drive): power is sent exclusively to the front wheels. it is cost-effective to manufacture, maximizes cabin space, and provides dependable traction in wet conditions because the engine's weight rests directly over the driving tires. rwd (rear-wheel drive): power is sent exclusively to the rear wheels. favored in luxury sedans and sports cars because separating steering (front) from propulsion (rear) improves weight balance and handling precision, though it requires more caution on slippery roads. awd (all-wheel drive): automatically distributes power to all four wheels when sensors detect a loss of traction. enhances stability in heavy rain, snow, or loose sand without requiring driver input. 4wd / 4x4 (four-wheel drive): a robust drivetrain engineered for demanding off-road conditions. it typically allows the driver to manually lock the front and rear axles together so all wheels turn at the exact same speed to traverse rocks, mud, or deep sand. driving modes in our range: haval v7: 9 modes (4wd). tank 300: 9 modes, plus tank turn and crawl control. tank 500: all-terrain and expert modes listed, count not published. tank 700: 11 modes. what they do: electronic settings that adjust throttle sensitivity, steering weight, transmission shift points, and sometimes suspension stiffness. common modes: eco (softens throttle response and reduces air-conditioning output to conserve fuel), normal/comfort (balances responsiveness and ride smoothness for everyday driving), sport (sharpens accelerator response and holds gears longer for faster acceleration), and terrain modes such as sand/mud/snow (adjusts traction control to prevent wheelspin on loose or slippery surfaces).  1. the powertrain (how the vehicle generates and delivers power) engine displacement &amp; cylinders (liters / l &amp; i4, v6, etc.) in our range: haval v7: 2.0-litre turbo. tank 300: 2.0-litre turbo. tank 500: 3.0-litre twin-turbo v6. tank 700: 3.0-litre twin-turbo v6. prado: 2.4-litre turbo four-cylinder. what it means: measured in liters (e.g., 1.5l, 2.0l, 5.0l), displacement is the total internal volume inside the engine's cylinders where fuel and air combine to create energy. cylinders are the chambers where this combustion occurs (e.g., i4 = 4 cylinders in a straight line; v6 = 6 cylinders arranged in a "v" configuration). real-world impact: smaller engines (1.0l-2.0l) prioritize fuel efficiency and are well-suited for daily commuting. larger engines (3.0l-6.0l+) consume more fuel but provide higher power reserves, smoother operation under heavy loads, and a deeper engine note. common variations:  naturally aspirated (na): the engine draws in air using normal atmospheric pressure without assistance. these engines are mechanically simple, predictable, and reliable, though they offer less immediate acceleration at low speeds. turbocharged (t / turbo): uses a turbine driven by the engine's exhaust gases to force compressed air into the cylinders. this allows a smaller, more fuel-efficient engine to generate the power output of a much larger engine when you press the accelerator firmly. hybrid (hev) &amp; plug-in hybrid (phev): pairs a gasoline engine with an electric motor and battery. standard hybrids recharge their batteries automatically through braking and engine power. plug-in hybrids connect to an external power source to drive purely on electricity for shorter distances (typically 30-80 km) before switching to gasoline. electric vehicle (ev): operates entirely on batteries and electric motors without a gasoline engine, providing immediate acceleration, quiet operation, and zero tailpipe emissions. horsepower (hp / bhp / kw) in our range: haval v7: 228 hp. tank 300: 224 hp. tank 500: 348 hp. tank 700: 355 hp. prado: 267 hp. what it means: a measurement of how quickly an engine can produce energy over time. real-world impact: determines the vehicle's top speed and its ability to maintain momentum at higher speeds. higher horsepower makes overtaking slower traffic on multi-lane highways noticeably easier. examples: economy city car (~100-150 hp) | mid-size family suv (~180-250 hp) | performance sports car (~350-500+ hp). torque (nm or lb-ft) in our range: haval v7: 380 nm. tank 300: 387 nm. tank 500: 500 nm. tank 700: 560 nm. prado: 430 nm. what it means: a measurement of rotational force, the twisting strength the engine sends to the wheels to move the weight of the vehicle. real-world impact: determines initial acceleration from a standstill and pulling strength. higher torque provides stronger responsiveness when pulling away from traffic lights, merging onto fast roads, climbing steep inclines, or carrying heavy passenger and cargo loads. examples: compact commuter (~150-200 nm) | turbocharged sedan (~300-400 nm) | heavy-duty pickup or electric vehicle (~500-800+ nm). transmission (gearbox) in our range: haval v7: 9-speed dual-clutch (9dct). tank 300: 8-speed automatic (zf 8at). tank 500: 9-speed automatic. tank 700: 9-speed automatic. prado: 8-speed automatic. what it means: regulates how power is transferred from the engine to the wheels across different driving speeds, operating much like the gears on a bicycle. common variations:  automatic (at): changes gears automatically (commonly 6 to 10 speeds) for smooth, effortless driving. cvt (continuously variable transmission): uses a variable belt-and-pulley system instead of fixed metal gears. it keeps the engine running at its most fuel-efficient speed, though the engine sound can remain steady and elevated during rapid acceleration. dct (dual-clutch transmission): an automated manual gearbox that pre-selects the next gear for near-instant shifts. it delivers crisp, responsive performance at speed, though it can occasionally feel less smooth in slow, stop-and-go traffic. manual: requires the driver to operate a clutch pedal and shift gears by hand. offers direct control over the vehicle, though it is now mostly limited to entry-level models and enthusiast sports cars. common automotive terms home home home  1. the powertrain 1. the powertrain 1. the powertrain 1. the powertrain 2. handling, layout &amp; traction 2. handling, layout &amp; traction 2. handling, layout &amp; traction 2. handling, layout &amp; traction 3. dimensions &amp; vehicle classifications 3. dimensions &amp; vehicle classifications 3. dimensions &amp; vehicle classifications 3. dimensions &amp; vehicle classifications 4. off-road &amp; utility specifications 4. off-road &amp; utility specifications 4. off-road &amp; utility specifications 4. off-road &amp; utility specifications 5. safety, technology &amp; ownership 5. safety, technology &amp; ownership 5. safety, technology &amp; ownership 5. safety, technology &amp; ownership 6. common dealership &amp; purchasing terms 6. common dealership &amp; purchasing terms 6. common dealership &amp; purchasing terms 6. common dealership &amp; purchasing terms   </slidetext>
+      <slidetext slideid="6aGDgu2zuBP.5YUa6Jnuvsb" slidebank="false" type="slide">the four models home home home  tank 300 tank 300 tank 300 tank 500 tank 500 tank 500 tank 700 tank 700 tank 700 haval v7 haval v7 haval v7</slidetext>
+      <slidetext slideid="6aGDgu2zuBP.5t5Wds9xH8A" slidebank="false" type="slide">  tank 300 detailed features, advantages, benefits tank 300: front and rear differential locks (rear only on the challenger trim) features (what it has) a differential lets the two wheels on one axle turn at different speeds, which is needed in corners. a differential lock cancels that freedom and joins the two wheels so they turn at the same speed. the tank 300 has locks on the front and rear axles. on the challenger trim only the rear lock is listed. the locks are engaged by the driver or the system, and they are released when grip returns. advantages (how it outperforms the alternative) power reaches the wheel with grip. an open differential sends power to the wheel with the least resistance, which is the slipping wheel. locks on both axles allow all four wheels to be forced to turn together in poor conditions. more traction from the same engine. the locks do not add power. they stop power being wasted at a spinning wheel. benefits (what this means for the driver) keeps moving in soft sand and mud. when one wheel is on loose ground, the locked wheels keep pushing, so the car does not sink in place. fewer recoveries. because the car keeps moving, you do not need to wait for another vehicle to pull you out. reaches the planned destination. a trip into the desert or onto a rocky track finishes as planned. tank 300: tank turn features (what it has) a function that reduces the turning radius when the car is at very low speed on loose ground. the car turns in a smaller space than its normal turning circle. it is a listed feature of the tank 300. advantages (how it outperforms the alternative) smaller turning circle than the normal one. a vehicle of this length turns in a wider circle without the function. works at low speed on a track. the function is designed for tight places. uses the vehicle's drive and braking system to help the car rotate. benefits (what this means for the driver) u-turns on narrow tracks. you turn in the space available instead of reversing several times. less risk of getting stuck. fewer back-and-forth movements on loose ground means fewer chances to dig in. easier in tight car parks. a smaller turn means fewer maneuvers. tank 300: 700 mm fording depth features (what it has) a rated water depth of 700 mm. it is the figure published on the tank 300 page. components that must stay dry, such as the air intake and electrical connections, are placed or sealed for that depth. this figure belongs to the tank 300 only. gwm's launch release gives the tank 700 a wading depth of 900 mm. advantages (how it outperforms the alternative) deeper rating than the v7 (580 mm). a published figure gives a known limit. air intake position and sealing are designed to keep water away from the engine. benefits (what this means for the driver) can pass deeper water. after rain you cross a wadi or flooded road that stops a lower car. lower risk of engine damage. you know the limit, and the car is built for it. more freedom to choose a route. you do not turn back at every shallow crossing. tank 300: 224 mm ground clearance features (what it has) the distance between flat ground and the lowest point of the underside is 224 mm. the lowest points are usually the axles, the differential and the exhaust. they are the parts that touch rocks first. the same figure is published for the tank 500. advantages (how it outperforms the alternative) higher than a typical road suv. a car with less clearance touches rocks and sand ridges sooner. more room under the axles. larger obstacles pass beneath the car. a ridge can be approached at a steeper angle before the underside touches it. benefits (what this means for the driver) less damage on rough tracks. the underside clears rocks, so you pay fewer repair bills. more route choices. you drive over sand ridges and stones that stop a lower car. fewer touches on curbs and speed bumps in the city, because the body is higher. tank 300: 9 driving modes, plus tank turn and crawl control features (what it has) nine selectable modes. each one changes throttle response, gearbox behavior and traction settings for a type of surface. crawl control holds a very low speed on steep or rough ground, so the driver steers and the car manages the pedals. tank turn is listed together with the modes. advantages (how it outperforms the alternative) a fixed setting works well on one surface. a mode changes the settings for each surface. crawl control controls the speed more precisely than a driver can with a pedal. the driver does not need to adjust each system by hand. benefits (what this means for the driver) less guessing on unfamiliar ground. you choose the mode for sand, mud or snow, so the car responds correctly. easier steep descents. crawl control holds the speed, so you can concentrate on steering. a newer off-road driver learns faster because the car sets itself up for the surface. tank 300: 2.0-litre turbo petrol with 8-speed automatic (zf 8at) features (what it has) a 2.0-litre direct-injection turbo petrol engine producing 224 hp (167 kw) and 387 nm. a turbocharger pushes extra air into the cylinders. direct injection sprays fuel into the cylinder. the 8-speed automatic is supplied by zf. it uses a torque converter and eight forward gears. advantages (how it outperforms the alternative) direct injection measures the fuel inside the cylinder more precisely than injection before the valve. eight gears give closer steps than a 4 or 5-speed automatic, so the engine stays nearer its best range. a torque converter transmits torque without sudden jumps at low speed on rough ground, which suits crawling. benefits (what this means for the driver) strong pull at low revs. torque of 387 nm lets the car climb a slope without a high engine speed. calm driving on rough tracks. gear changes happen without driver input, so you keep both hands on the wheel. lower fuel use on the highway, because the higher gears keep the engine speed low. tank 300: adaptive cruise, lane keeping and driver fatigue detection features (what it has) adaptive cruise control holds a gap to the vehicle ahead. lane keeping detects lane markings and steers the car gently back if it drifts. driver fatigue detection watches the driver's behavior and warns if it suggests tiredness. a 360-degree view is listed for the same model. advantages (how it outperforms the alternative) reacts to traffic. normal cruise control keeps one speed regardless of the car ahead. uses a sensor to measure the driver. a car without it relies on the driver to notice tiredness. warns before the car leaves the lane, when a driver without lane keeping would not notice. benefits (what this means for the driver) less fatigue on long drives, because the car manages the gap to the car ahead. a warning to stop when you are tired, which reduces the chance of a lapse of attention. safer return trips from the desert or the mountains.   the four models home home home  1. specs 1. specs 1. specs 1. specs 2. ref. card 2. ref. card 2. ref. card 2. ref. card 3. fab 3. fab 3. fab 3. fab 4. gallery 4. gallery 4. gallery 4. gallery tank 300 tank 300 tank 300 tank 500 tank 500 tank 500 tank 700 tank 700 tank 700 haval v7 haval v7 haval v7   </slidetext>
+      <slidetext slideid="6aGDgu2zuBP.6AaXy670SIa" slidebank="false" type="slide">  tank 500 detailed features, advantages, benefits tank 500: seven seats in a 2+3+2 layout features (what it has) three rows of seats. two seats in the front row, three in the middle row and two in the back row. a 4,886 mm long body with a 1,934 mm width provides the space for the third row. the model is positioned as a 7-seater luxury off-road suv. advantages (how it outperforms the alternative) carries two more people than a five-seat suv such as the tank 700 or the v7. the 3.0-litre v6 twin-turbo provides power for a seven-person load. the third row is built into the body, so it does not need an add-on. benefits (what this means for the driver) the whole family travels together. a family with grandparents or cousins uses one car. no second car for a family visit, so you save fuel and the effort of two drivers. children are seated in their own rows, so there is less crowding on long drives. tank 500: 3.0-litre twin-turbo v6: 348 hp, 500 nm, 0 to 100 km/h in 7.3 seconds features (what it has) six cylinders in a v arrangement. two turbochargers each push extra air into the cylinders. output is 348 hp (260 kw) and 500 nm of torque. the car reaches 100 km/h from rest in 7.3 seconds, according to the official specification. advantages (how it outperforms the alternative) two turbochargers supply air to a larger engine more evenly than one large turbocharger, so torque is available over a wide range. more power and torque than the tank 300 (224 hp and 387 nm), which suits a larger and heavier body. a v6 runs with less vibration than a four-cylinder engine of similar output. benefits (what this means for the driver) safe overtaking with a full car. the extra torque means the car accelerates with seven people on board. less effort on mountain roads. because the engine has reserve torque, it does not strain on a climb. a quieter highway drive, because the engine does not need high revs. tank 500: 9-speed automatic features (what it has) an automatic transmission with nine forward gears. a computer selects the gear according to speed, throttle and load. more gears divide the engine's speed range into smaller steps. advantages (how it outperforms the alternative) closer gear steps than a 6-speed automatic, so the engine stays near its best operating range. a higher top gear lets the engine turn more slowly at highway speed. fewer large rev changes between gears. benefits (what this means for the driver) lower fuel use on the highway, because low engine speed uses less fuel. a quieter cabin at cruising speed, because the engine turns slowly. gear changes that passengers hardly notice, which is comfortable for seven people. tank 500: 14.6-inch infotainment screen and 12.3-inch cluster features (what it has) a 14.6-inch infotainment screen in the center and a 12.3-inch digital instrument cluster in front of the driver. the cluster shows speed and driving information. the central screen shows navigation, media and settings. both are listed for the tank 500. advantages (how it outperforms the alternative) a larger display than a typical 8 to 10-inch screen. map and menu items are larger. the digital cluster can change what it shows, and a dial cluster cannot. driving data and entertainment are on separate screens. benefits (what this means for the driver) easier navigation. a large map shows the route clearly, so you see the right exit early. passengers can use the screen. the front passenger chooses music or a destination while you drive. less distraction. you find information in one glance. tank 500: blind spot warning, 360-degree view and automatic emergency braking features (what it has) blind spot warning uses sensors at the rear corners to detect vehicles beside the car and lights a warning in the mirror. a 360-degree view joins camera images into one view around the car. automatic emergency braking applies the brakes when it detects a likely collision. advantages (how it outperforms the alternative) detects vehicles that the mirrors do not show. a driver without it relies on a head check. the 360-degree view shows the sides of a long car. a 4,886 mm body is harder to judge than a short one. brakes without the delay of human reaction. benefits (what this means for the driver) safer lane changes on a busy highway, because the warning tells you a car is beside you. easier parking for a long car, because you see all four sides. fewer collisions with seven people on board, because the car brakes when you are late.   the four models home home home  1. specs 1. specs 1. specs 1. specs 2. ref. card 2. ref. card 2. ref. card 2. ref. card 3. fab 3. fab 3. fab 3. fab 4. gallery 4. gallery 4. gallery 4. gallery    tank 300 tank 300 tank 300 tank 500 tank 500 tank 500 tank 700 tank 700 tank 700 haval v7 haval v7 haval v7</slidetext>
+      <slidetext slideid="6aGDgu2zuBP.60tPC8l4D2R" slidebank="false" type="slide">  tank 700 detailed features, advantages, benefits tank 700: 3.0-litre twin-turbo v6: 355 hp, 560 nm features (what it has) six cylinders in a v arrangement with two turbochargers. each turbocharger pushes extra air into the cylinders. output is 355 hp and 560 nm of torque, according to gwmuae.com. it is the highest output among the four models in this program. the transmission is a 9-speed automatic, according to gwm's launch release. advantages (how it outperforms the alternative) more torque than the tank 500 (500 nm) and the prado (430 nm), so it pulls a heavy body with less effort. 355 hp compares with 267 hp for the prado, a difference of 88 hp. a larger engine with two turbochargers keeps torque available over a wide speed range. benefits (what this means for the driver) strong acceleration with a full load, because the engine has reserve torque. easier driving on dunes and slopes, because torque is available without high revs. a relaxed highway drive, because the engine works well within its range. tank 700: rear locking differential features (what it has) a differential allows the two rear wheels to turn at different speeds in corners. a locking differential joins the two wheels so they turn at the same speed. the lock is released when grip returns, so normal cornering is possible. the gwmuae.com tank 700 page lists a rear locking differential. gwm's launch release lists front and rear electronic differential locks and a center m-lock. advantages (how it outperforms the alternative) power reaches the rear wheel with grip. an open differential sends power to the wheel with the least resistance. rear traction is higher than on an open differential, in sand and on loose gravel. the prado page lists a rear torque-sensing limited-slip differential, which reduces slip but does not force both wheels to turn together. benefits (what this means for the driver) keeps moving in sand and loose ground, because the second wheel still drives the car. fewer recoveries, because the car does not dig in at one wheel. more confidence on dunes, because you know traction is available. tank 700: 239 mm ground clearance features (what it has) the distance between flat ground and the lowest point of the underside is 239 mm. this is the highest published figure in the range. the tank 300 and tank 500 are 224 mm. toyota uae publishes about 221 mm for the prado. advantages (how it outperforms the alternative) 15 mm more than the tank 300 and tank 500, and about 18 mm more than the prado. more room under the axles and differentials for rocks and sand ridges. the underside touches obstacles later than on a lower body. benefits (what this means for the driver) less damage on rough tracks, because the underside clears obstacles. more freedom to choose a route, because ridges stop a lower car. fewer touches on steep ramps and curbs, because the body is higher. tank 700: 11 driving modes features (what it has) eleven selectable modes. each one changes throttle response, traction control and other settings for a surface or condition. the driver selects the mode with a control in the cabin. the tank 300 and the v7 each list 9 modes. advantages (how it outperforms the alternative) two more modes than the tank 300 allow finer settings for different surfaces. a fixed setting is a compromise for all surfaces, and a mode is tuned for one. the system adjusts several functions at once, and the driver does not set each one by hand. benefits (what this means for the driver) less guessing on dunes, mud and snow, because you choose the setting for the surface. more confidence off-road, because the car responds as expected. a new off-road driver learns faster, because the car sets itself up for the surface. tank 700: 16.2-inch ultra-wide display and rear touchscreen features (what it has) a 16.2-inch ultra-wide display in the front. a second touchscreen is provided for rear passengers. the front display carries navigation, media and vehicle information. the rear touchscreen lets passengers control functions from the back. advantages (how it outperforms the alternative) a wider display shows more of the map than a standard-shaped screen. rear passengers have their own control, and in a car with one screen they depend on the front passengers. the front display is larger than the tank 500 screen (14.6 inches). benefits (what this means for the driver) easier navigation, because the wide map shows more of the road ahead. rear passengers stay occupied and comfortable, so the driver is not asked for changes. fewer interruptions for the driver on long drives. tank 700: harman kardon premium audio features (what it has) a sound system tuned by harman kardon for the car's cabin. speakers are placed around the cabin, and an amplifier drives them. gwm's launch release lists 16 speakers and active noise cancellation. advantages (how it outperforms the alternative) tuned for the cabin. a basic system is not tuned to the interior shape. a dedicated amplifier supplies more power to the speakers than a standard head unit. tuning by an audio specialist keeps sound clear at higher volume. benefits (what this means for the driver) clear music and speech, so calls and navigation voice are easy to hear. a long drive is more pleasant, because every passenger hears good sound. less need to raise the volume, so there is less fatigue. tank 700: nappa leather features (what it has) nappa is a soft, full-grain leather that is not heavily coated. it covers the seats of the tank 700. the page lists nappa leather for this model. advantages (how it outperforms the alternative) softer than standard automotive leather. a less coated surface breathes better than a heavily coated one. a higher-grade material than fabric. benefits (what this means for the driver) more comfortable on long journeys, because the surface is soft. a premium cabin impression for the owner and passengers. a leather surface can be wiped after a trip with children. tank 700: 6 years / 200,000 km vehicle warranty and 10 years / 1,000,000 km engine and transmission warranty features (what it has) a vehicle warranty of 6 years or 200,000 km. an engine and transmission warranty of 10 years or 1,000,000 km. the maker repairs covered defects within these limits, according to the warranty terms. advantages (how it outperforms the alternative) the vehicle cover is longer than the prado's 3 years or 100,000 km for passenger vehicles. the engine and transmission are the most expensive assemblies, and they have the longest cover. the vehicle warranty distance limit is twice the prado's (200,000 km against 100,000 km). benefits (what this means for the driver) lower risk of a large repair bill, because covered defects are repaired by the maker. easier cost planning, because major failures are covered. a stronger purchase for owners who keep a car for ten years.   the four models home home home  1. specs 1. specs 1. specs 1. specs 2. ref. card 2. ref. card 2. ref. card 2. ref. card 3. fab 3. fab 3. fab 3. fab 4. gallery 4. gallery 4. gallery 4. gallery    tank 300 tank 300 tank 300 tank 500 tank 500 tank 500 tank 700 tank 700 tank 700 haval v7 haval v7 haval v7</slidetext>
+      <slidetext slideid="6aGDgu2zuBP.5hViDf3PbSN" slidebank="false" type="slide">  haval v7 detailed features, advantages, benefits haval v7: 9-speed dual-clutch transmission (9dct) features (what it has) two separate clutches. one clutch control odd-numbered gears (1, 3, 5, 7, 9), and the other controls even-numbered gears (2, 4, 6, 8). nine forward gears. this provides a wide range of gear ratios compared to older 6- or 7-speed gearboxes. computerized gear pre-selection. while you drive in one gear, the computer already has the next gear lined up on the second clutch. automatic and manual modes. it drives like a standard two-pedal automatic, though most models let you take manual control using paddle shifters. advantages (how it outperforms standard automatics) millisecond shift speeds. because the next gear is already on standby, the transmission swaps clutch almost instantly without interrupting engine power. lower engine workload at high speeds. the extra 8th and 9th gears allow the engine to spin at much lower rpms when cruising on the highway. direct mechanical connection. unlike traditional automatics that lose energy through a fluid torque converter, a dct transfers power directly through solid gears. benefits (what this means for the driver) better fuel economy. direct power transfer and low highway rpms help you save money at the gas pump, especially on long drives. smoother, quicker acceleration. you get a sportier, more responsive feel when merging or overtaking because there is no lag or "shift shock" between gears. a quieter cabin. because the engine works less hard at cruising speeds, you hear less engine noise and feel fewer vibrations on the highway. haval v7: 2.0-litre turbo engine: 228 hp, 380 nm features (what it has) turbocharger. exhaust gas spins a turbine that drives a compressor, and the compressor pushes extra air into the cylinders. more air allows more fuel to burn in each cycle. the engine produces 228 hp (170 kw) and 380 nm of torque from 2.0 liters. direct pairing with the 9-speed dual-clutch transmission. the gearbox keeps the engine in the range where the turbocharger delivers its torque. advantages (how it outperforms the alternative) higher output per liter. a naturally aspirated engine needs a larger displacement to produce similar torque, and a larger engine is heavier and uses more fuel at idle. torque is available at lower engine speed than in an engine without a turbocharger, so the car pulls without needing high revs. a smaller engine has less internal friction and less mass than a larger engine of the same output. benefits (what this means for the driver) confident overtaking. the extra torque at lower revs means the car accelerates when you press the pedal, without waiting for a downshift. lower fuel use in daily driving. the small displacement uses less fuel when the car cruises, so you spend less at the pump. easier city driving. because torque arrives early, you do not need to rev the engine to pull away from traffic lights. haval v7: 360-degree camera features (what it has) several cameras are fitted around the body. the system joins their images into one view of the area around the car. the view appears on the 15.6-inch touchscreen. the driver sees the car from above, with the surroundings on all four sides. the system works at low speed. it is used for parking and for moving through narrow spaces. advantages (how it outperforms the alternative) covers the blind areas. mirrors cannot show the ground directly beside and below the doors, and the camera view shows that area. shows low objects. posts, curbs and small obstacles below the window line are visible on the screen, and they are not visible from the seat. shows all sides at once. a reversing camera alone shows only the rear. benefits (what this means for the driver) easier parking in tight spaces. because you see the gap on every side, you place the car in one movement instead of several corrections. fewer scratches and repair costs. you see the curb or the pillar before you touch it, so you stop in time. less stress in a busy car park. you do not need to judge distance by eye or ask a passenger to step out and guide you. haval v7: 15.6-inch central touchscreen features (what it has) a touchscreen of 15.6 inches in the center of the dashboard. the driver controls maps, media, the camera view and vehicle settings by touch. maps, the camera view and vehicle settings exist on the same screen. the driver does not need separate screens for each. the screen works together with a 12.3-inch cluster and a 9-inch windscreen head-up display, which carry the speed and driving information. advantages (how it outperforms the alternative) a larger display area than a typical 8 to 10-inch screen. map detail and buttons are drawn larger on the display. one screen holds many functions. the driver finds each function in a menu on the same display, and does not search through several small panels. information is split by purpose. driving data stays in the cluster and head-up display, and the central screen holds the rest. benefits (what this means for the driver) less time looking away from the road. because buttons and maps are large, you find them with one glance and one touch. easier navigation. a large map shows more of the route, so you see the next turn earlier and make fewer wrong turns. passengers can help. the front passenger reads the same large screen and can choose music or a destination while you keep driving. haval v7: refrigerated center armrest features (what it has) a storage compartment inside the center armrest. it cools its contents using the car's air conditioning system. the compartment is closed. cooled air stays inside it, and the cabin is not affected. it is reachable from both front seats. advantages (how it outperforms the alternative) cools without ice. a standard armrest or console box only holds items at cabin temperature. fixed in the car. a separate cool box takes space in the boot and needs ice or a power connection. uses a system already in the car. the air conditioning supplies the cooling, so no extra equipment is needed. benefits (what this means for the driver) cold drinks on long summer drives. water and drinks stay cool in the armrest, so you do not stop to buy them. fewer stops with children. because drinks are within reach, children do not ask for a stop to get something cold. more boot space. you do not need to carry a cool box, so the luggage area is free for bags. haval v7: wading depth 580 mm (4wd) features (what it has) a rated water depth of 580 mm for the 4wd version. this is the depth of water the maker states the car can drive through. the air intake, electrical connections and drivetrain seals are designed for water contact up to the rated height. the rating applies to the 4wd version only. advantages (how it outperforms the alternative) higher than an ordinary road car. a car without a rated wading depth has no stated safe limit, and its air intake may be low enough to take in water. the rated figure is a known limit. the driver can compare it with the water depth on the road before entering. sealed components reduce the risk of water entering electrical connections. benefits (what this means for the driver) can cross shallow floods. after heavy rain you can pass water below 580 mm instead of turning back. less risk of engine damage. water reaching the air intake can damage an engine, and the rated limit tells you when it is unsafe. more confidence on wet roads. you know the limit before you decide. haval v7: 4wd with electronically controlled rear axle lock and 9 driving modes features (what it has) a rear axle lock controlled by electronics. when the system detects slip, it joins the two rear wheels so they turn together. nine driving modes on the 4wd version. each mode changes how the car delivers power and responds to the road surface. both features are listed for the 4wd version only. advantages (how it outperforms the alternative) reacts to slip. a mechanical open axle sends power to the wheel with the least grip, and the lock sends power to both wheels. surface settings. a car with one fixed setting cannot adapt, and a mode adjusts the response for sand, mud, snow or road. electronic control engages the lock when needed, so the driver does not need to select it by hand. benefits (what this means for the driver) keeps moving on loose ground. when one rear wheel slips on sand or gravel, the other wheel still pushes, so the car does not stop. less guessing. you select the mode for the surface, so the car is set up for it. more confident weekend trips. you can leave the paved road knowing the car has traction aids. haval v7: full-speed adaptive cruise control, automatic emergency braking and l2 assistance features (what it has) adaptive cruise control keeps a set gap to the vehicle ahead. it slows and speeds up the car within its speed range. automatic emergency braking detects a likely collision and applies the brakes if the driver does not react. l2 assistance means the car controls speed and steering support together, and the driver stays responsible and keeps hands ready. advantages (how it outperforms the alternative) works across the full speed range. a basic cruise control only holds one speed and does not react to traffic. reacts faster than a human in a sudden stop. the sensor measures distance continuously and brakes without the delay of human reaction. combines speed and steering support. a car without l2 assistance leaves both fully to the driver. benefits (what this means for the driver) less fatigue on long drives. the car manages the gap to the car ahead, so you do not press and release the pedal all the time. fewer collisions in slow traffic. because the car brakes when you are distracted for a moment, the impact is avoided or reduced. safer family travel. the systems act before an impact, so passengers are protected sooner. haval v7: 2026 a-ncap and e-ncap five-star rating features (what it has) two independent crash test programs awarded five stars. a-ncap and e-ncap are test organizations that are not owned by the brand. the rating is based on structured tests. tests assess adult and child occupant protection, and driver assistance systems. the rating is for the 2026 testing year. advantages (how it outperforms the alternative) an outside body tested the car. a brand's own safety claim is less reliable than an independent result. five stars is the highest level in the scale. two programs agree. a result confirmed by both is harder to dispute. benefits (what this means for the driver) evidence for the family. a buyer who worries about an unfamiliar brand sees an independent result. trust at the point of decision. because the test is not run by the brand, you can use it in the showroom as proof. a public rating can be quoted by the salesperson and checked by the customer.   the four models home home home  1. specs 1. specs 1. specs 1. specs 2. ref. card 2. ref. card 2. ref. card 2. ref. card 3. fab 3. fab 3. fab 3. fab 4. gallery 4. gallery 4. gallery 4. gallery    tank 300 tank 300 tank 300 tank 500 tank 500 tank 500 tank 700 tank 700 tank 700 haval v7 haval v7 haval v7</slidetext>
+      <slidetext slideid="6MV86Z51l5D.5v8KoJCH5y2" slidebank="false" type="slide">knowledge check home home home  	quiz guidelines:  the quiz contains varying types (mcq, multiple response, drag &amp; drop, etc.). question type is indicated next to the question. you have 2 attempts per question. you have unlimited attempts to retake the entire quiz. a minimum score of 80% is required to pass. questions cannot be skipped. the final score and answer review are available upon completion. do not close the quiz until you have answered all questions.  start start start start</slidetext>
+      <slidetext slideid="6MV86Z51l5D.5YIee9f3iT2" slidebank="false" type="slide">incorrect that is incorrect. please try again. try again try again try again try again try again try again incorrect you did not select the correct response. continue continue continue continue continue continue correct that's right!  you selected the correct response. continue continue continue continue continue continue  tells the buyer what the car offers that they did not know to ask for tells the buyer what the car offers that they did not know to ask for tells the buyer what the car offers that they did not know to ask for tells the buyer what the car offers that they did not know to ask for tells the buyer what the car offers that they did not know to ask for tells the buyer what the car offers that they did not know to ask for waits for the customer to ask about each feature waits for the customer to ask about each feature waits for the customer to ask about each feature waits for the customer to ask about each feature waits for the customer to ask about each feature waits for the customer to ask about each feature talks about the price first talks about the price first talks about the price first talks about the price first talks about the price first talks about the price first what does an advocate advisor do that an order taker does not? answers every question quickly and takes the order answers every question quickly and takes the order answers every question quickly and takes the order answers every question quickly and takes the order answers every question quickly and takes the order answers every question quickly and takes the order submit 8 submit 8 submit 8 submit 8</slidetext>
+      <slidetext slideid="6MV86Z51l5D.6PPfUOwDjpO" slidebank="false" type="slide">incorrect that is incorrect. please try again. try again try again try again try again try again try again incorrect you did not select the correct response. continue continue continue continue continue continue correct that's right!  you selected the correct response. continue continue continue continue continue continue  which of these customers have a need for the feature? select all that apply.       submit 8 submit 8 submit 8 submit 8</slidetext>
+      <slidetext slideid="6MV86Z51l5D.6V7zlDifhEu" slidebank="false" type="slide">incorrect that is incorrect. please try again. try again try again try again try again try again try again incorrect you did not select the correct response. continue continue continue continue continue continue correct that's right!  you selected the correct response. continue continue continue continue continue continue  gap between the ground and the lowest part of the car pushes extra air into the engine for more power twisting force you feel at low speeds deepest water the car can drive through match each term to its plain-language meaning. ground clearance turbo torque (nm) wading depth submit 8 submit 8 submit 8 submit 8</slidetext>
+      <slidetext slideid="6MV86Z51l5D.6apWynjpvVu" slidebank="false" type="slide">incorrect that is incorrect. please try again. try again try again try again try again try again try again incorrect you did not select the correct response. continue continue continue continue continue continue correct that's right!  you selected the correct response. continue continue continue continue continue continue  the tank 700 has 239 mm of ground clearance.  drag each statement to the correct part of the fab model. drop correct feature here  the distance between flat ground and the lowest point of the underside is 239 mm. less damage on rough tracks, because the underside clears obstacles. drop correct advantage here  drop correct benefit here  more room under the axles and differentials for rocks and sand ridges. submit 8 submit 8 submit 8 submit 8</slidetext>
+      <slidetext slideid="6MV86Z51l5D.5iPid2ACsYh" slidebank="false" type="slide">incorrect that is incorrect. please try again. try again try again try again try again try again try again incorrect you did not select the correct response. continue continue continue continue continue continue correct that's right!  you selected the correct response. continue continue continue continue continue continue  a father needs seven seats. which model fits? submit 8 submit 8 submit 8 submit 8    </slidetext>
+      <slidetext slideid="6MV86Z51l5D.6KR2ehgSCdw" slidebank="false" type="slide">incorrect that is incorrect. please try again. try again try again try again try again try again try again incorrect you did not select the correct response. continue continue continue continue continue continue correct that's right!  you selected the correct response. continue continue continue continue continue continue  the first 60 seconds: greet the customer discovery: listen for facts and feelings sell: ask spin questions objection handling: use acrc close: agree the next step (what, when and who) put the five steps of the sales conversation in order. submit 8 submit 8 submit 8 submit 8</slidetext>
+      <slidetext slideid="6MV86Z51l5D.6Dzu4nisnCu" slidebank="false" type="slide">incorrect that is incorrect. please try again. try again try again try again try again try again try again incorrect you did not select the correct response. continue continue continue continue continue continue correct that's right!  you selected the correct response. continue continue continue continue continue continue  price price price price price price tone tone tone tone tone tone test drive test drive test drive test drive test drive test drive permission permission permission permission permission permission body language body language body language body language body language body language which four checks should you cover in the first 60 seconds? select all that apply. greeting greeting greeting greeting greeting greeting submit 8 submit 8 submit 8 submit 8</slidetext>
+      <slidetext slideid="6MV86Z51l5D.6bnRpaRproW" slidebank="false" type="slide">incorrect that is incorrect. please try again. try again try again try again try again try again try again incorrect you did not select the correct response. continue continue continue continue continue continue correct that's right!  you selected the correct response. continue continue continue continue continue continue  the haval v7 360-degree camera:  put the fab statements in order from feature to benefit. drop correct feature here  several cameras are fitted around the body. the system joins their images into one view. it covers the blind areas beside and below the doors. drop correct advantage here  drop correct benefit here  parking is easier in tight spaces, with fewer scratches and repair costs. submit 8 submit 8 submit 8 submit 8</slidetext>
+      <slidetext slideid="6MV86Z51l5D.5jc7G3rCfZM" slidebank="false" type="slide">incorrect  that is incorrect. please try again. try again try again try again try again try again try again incorrect you did not select the correct response. continue  continue  continue  continue  continue  continue  correct  that's right! you selected the correct response. continue continue continue continue continue continue   gwm is a very big brand, and thousands of customers already drive our cars. you can trust us. gwm is a very big brand, and thousands of customers already drive our cars. you can trust us. gwm is a very big brand, and thousands of customers already drive our cars. you can trust us. i understand that a new brand needs trust. what would you like to see in order to feel confident? the v7 has a 2026 five-star rating from both a-ncap and e-ncap, and every model has 6 years or 200,000 km of vehicle warranty. does that help? i understand that a new brand needs trust. what would you like to see in order to feel confident? the v7 has a 2026 five-star rating from both a-ncap and e-ncap, and every model has 6 years or 200,000 km of vehicle warranty. does that help? i understand that a new brand needs trust. what would you like to see in order to feel confident? the v7 has a 2026 five-star rating from both a-ncap and e-ncap, and every model has 6 years or 200,000 km of vehicle warranty. does that help? i understand. all our models come with a 10-year or 1,000,000 km warranty on the whole car, so you have nothing to worry about. i understand. all our models come with a 10-year or 1,000,000 km warranty on the whole car, so you have nothing to worry about. i understand. all our models come with a 10-year or 1,000,000 km warranty on the whole car, so you have nothing to worry about. i do not know the chinese brand. how can i be sure this car is safe and reliable? submit 8 submit 8 submit 8 submit 8 select the most appropriate response.</slidetext>
+      <slidetext slideid="6MV86Z51l5D.6WkVeJjYzSl" slidebank="false" type="slide">incorrect - خطأ that is incorrect. please try again. try again – حاول مجددا try again – حاول مجددا try again – حاول مجددا try again – حاول مجددا try again – حاول مجددا try again – حاول مجددا incorrect - خطأ you did not select the correct response. continue - إستمر continue - إستمر continue - إستمر continue - إستمر continue - إستمر continue - إستمر correct - صحيح that's right! you selected the correct response. continue - إستمر continue - إستمر continue - إستمر continue - إستمر continue - إستمر continue - إستمر   the tank 700 has 355 hp, 560 nm of torque, a 9-speed automatic gearbox and a wading depth of 900 mm. it is a beast. the tank 700 has 355 hp, 560 nm of torque, a 9-speed automatic gearbox and a wading depth of 900 mm. it is a beast. the tank 700 has 355 hp, 560 nm of torque, a 9-speed automatic gearbox and a wading depth of 900 mm. it is a beast. any of our tank models will work well in the desert. would you like to book a test drive? any of our tank models will work well in the desert. would you like to book a test drive? any of our tank models will work well in the desert. would you like to book a test drive? sounds like great weekends. may i ask what do you drive now, and have you ever turned back because the sand was too soft? once i understand what happens on your trips, i can show you the feature that will help you the most. sounds like great weekends. may i ask what do you drive now, and have you ever turned back because the sand was too soft? once i understand what happens on your trips, i can show you the feature that will help you the most. sounds like great weekends. may i ask what do you drive now, and have you ever turned back because the sand was too soft? once i understand what happens on your trips, i can show you the feature that will help you the most. we go to the desert every weekend. which car would you recommend? select the most appropriate response. submit 8 submit 8 submit 8 submit 8</slidetext>
+      <slidetext slideid="65Id0F9Zv7o.67bxEm6I9Q0" slidebank="false" type="slide">the showroom home home home </slidetext>
+    </search>
   </nav_data>
-  <resource_data description="" />
+  <resource_data description="&lt;p align='left'&gt;&lt;font face='Lato' style='font-size: 11px;' size='11' color='#BABBBA'&gt;Here are some useful links and documents:&lt;/font&gt;&lt;/p&gt;">
+    <resources>
+      <resource url="story_content/external_files/Driving_Sales_Excellence_Participant_Handout.pdf" image="story_content/6rBUxB6K1by.png" title="Driving_Sales_Excellence_Participant_Handout" translationId="6JY6J6gyVLg" />
+      <resource url="story_content/external_files/0.Knowledge-Bank-GWM-v6.docx" image="story_content/6EvJWBWd5zp.png" title="0.Knowledge-Bank-GWM-v6" translationId="5VOkRBUAyAn" />
+      <resource url="story_content/external_files/1.Section 1. Simplified Common Automotive Terms.docx" image="story_content/5vDUY3TJjRJ.png" title="1.Section 1. Simplified Common Automotive Terms" translationId="5f5Q4rgzlHD" />
+      <resource url="story_content/external_files/2.Section 2. The Four Models.docx" image="story_content/6bKVImiyg3F.png" title="2.Section 2. The Four Models" translationId="6UMKmRwNNf5" />
+      <resource url="story_content/external_files/1.1.Section 1. Simplified Common Automotive Terms - 1. The Powertrain.docx" image="story_content/6HPANFep51l.png" title="1.1.Section 1. Simplified Common Automotive Terms - 1. The Powertrain" translationId="6DUnHrSKuBh" />
+      <resource url="story_content/external_files/1.2.Section 1. Simplified Common Automotive Terms - 2. Handling, Layout &amp; Traction.docx" image="story_content/6ddPr7ZbEG0.png" title="1.2.Section 1. Simplified Common Automotive Terms - 2. Handling, Layout &amp;amp; Traction" translationId="6mgaurksGjD" />
+      <resource url="story_content/external_files/1.3.Section 1. Simplified Common Automotive Terms - 3. Dimensions &amp; Vehicle Classifications.docx" image="story_content/5qBFkMTDggK.png" title="1.3.Section 1. Simplified Common Automotive Terms - 3. Dimensions &amp;amp; Vehicle Classifications" translationId="5nTho3qB9aR" />
+      <resource url="story_content/external_files/1.4.Section 1. Simplified Common Automotive Terms - 4. Off-Road &amp; Utility Specifications (SUVs &amp; Trucks).docx" image="story_content/6pOEOps6oxc.png" title="1.4.Section 1. Simplified Common Automotive Terms - 4. Off-Road &amp;amp; Utility Specifications (SUVs &amp;amp; Trucks)" translationId="5wLMGhnbf1I" />
+      <resource url="story_content/external_files/1.5.Section 1. Simplified Common Automotive Terms - 5. Safety, Technology &amp; Ownership.docx" image="story_content/5uZi8A11Aig.png" title="1.5.Section 1. Simplified Common Automotive Terms - 5. Safety, Technology &amp;amp; Ownership" translationId="6HY2yQpUXco" />
+      <resource url="story_content/external_files/1.6.Section 1. Simplified Common Automotive Terms - 6. Common Dealership &amp; Purchasing Terms.docx" image="story_content/6TZ3IciazgP.png" title="1.6.Section 1. Simplified Common Automotive Terms - 6. Common Dealership &amp;amp; Purchasing Terms" translationId="6SLgE8pQ9NL" />
+      <resource url="story_content/external_files/2.1.Section 2. The Four Models - TANK 300.docx" image="story_content/68XxatyrUKt.png" title="2.1.Section 2. The Four Models - TANK 300" translationId="6PIjMwlw0YP" />
+      <resource url="story_content/external_files/2.2.Section 2. The Four Models - TANK 500.docx" image="story_content/5f0hg6mTiTf.png" title="2.2.Section 2. The Four Models - TANK 500" translationId="6rDfB3xrrSt" />
+      <resource url="story_content/external_files/2.3.Section 2. The Four Models - TANK 700.docx" image="story_content/6ODC4NBx3a5.png" title="2.3.Section 2. The Four Models - TANK 700" translationId="67r00JGvfWE" />
+      <resource url="story_content/external_files/2.4.Section 2. The Four Models - HAVAL V7.docx" image="story_content/5gDO6LLXHfx.png" title="2.4.Section 2. The Four Models - HAVAL V7" translationId="6KGld9gTIbJ" />
+      <resource url="story_content/external_files/2.1.1.Section 2. The Four Models - TANK 300 - Quick Ref Card.docx" image="story_content/6jY20ZuBApp.png" title="2.1.1.Section 2. The Four Models - TANK 300 - Quick Ref Card" translationId="6OfkqKhr4Fo" />
+      <resource url="story_content/external_files/2.2.1.Section 2. The Four Models - TANK 500 - Quick Ref Card.docx" image="story_content/5aq4V3fdqgt.png" title="2.2.1.Section 2. The Four Models - TANK 500 - Quick Ref Card" translationId="5c4nEYvmOB4" />
+      <resource url="story_content/external_files/2.3.1.Section 2. The Four Models - TANK 700 - Quick Ref Card.docx" image="story_content/6HaXgIf92PZ.png" title="2.3.1.Section 2. The Four Models - TANK 700 - Quick Ref Card" translationId="6CJSn0kw0UH" />
+      <resource url="story_content/external_files/2.4.1.Section 2. The Four Models - HAVAL V7 - Quick Ref Card.docx" image="story_content/5gd3Hu0NIS7.png" title="2.4.1.Section 2. The Four Models - HAVAL V7 - Quick Ref Card" translationId="5yrkv4ZQhju" />
+      <resource url="story_content/external_files/2.1.2.Section 2. The Four Models - TANK 300 - FAB.docx" image="story_content/5c66mYuNV0g.png" title="2.1.2.Section 2. The Four Models - TANK 300 - FAB" translationId="5YeqvnOcr4N" />
+      <resource url="story_content/external_files/2.2.2.Section 2. The Four Models - TANK 500 - FAB.docx" image="story_content/6emtC1F4DOR.png" title="2.2.2.Section 2. The Four Models - TANK 500 - FAB" translationId="6pWVSbf3uF3" />
+      <resource url="story_content/external_files/2.3.2.Section 2. The Four Models - TANK 700 - FAB.docx" image="story_content/6VIupbvZqB9.png" title="2.3.2.Section 2. The Four Models - TANK 700 - FAB" translationId="629febip8UH" />
+      <resource url="story_content/external_files/2.4.2.Section 2. The Four Models - HAVAL V7 - FAB.docx" image="story_content/6WN3qsyeBM6.png" title="2.4.2.Section 2. The Four Models - HAVAL V7 - FAB" translationId="6ZNEJkuCPgT" />
+    </resources>
+  </resource_data>
   <transcript_data />
   <glossary_data />
 </bwFrame>
